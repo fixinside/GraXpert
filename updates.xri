@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xri version="1.0">
+   <description>
+      <p>
+         GraXpert Panel: runs a locally installed GraXpert 4 from PixInsight.
+      </p>
+   </description>
+   <platform os="all" arch="noarch" version="1.9.6:1.9.99">
+      <package fileName="GraXpertPanel-1.2-20261220.tar.gz" sha1="62774de7e3351fa0e7bb98b017699c1f446f4da0" type="script" releaseDate="20261220">
+         <title>
+            GraXpert Panel 1.2
+         </title>
+         <remove>
+         </remove>
+         <description>
+            <p>
+               Installs the GraXpert Panel script under Script &gt; Utilities &gt; GraXpert.
+               It provides sample-free and AI background extraction and AI denoising
+               using a locally installed GraXpert 4.0.0 or newer (not included).
+            </p>
+         </description>
+      </package>
+   </platform>
+</xri>
